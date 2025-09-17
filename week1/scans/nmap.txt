@@ -1,0 +1,10 @@
+Starting Nmap 7.95 ( https://nmap.org ) at 2025-09-17 16:34 EEST
+Nmap scan report for 10.116.165.6
+Host is up (0.020s latency).
+MAC Address: 96:B1:AA:74:8D:23 (Unknown)
+Nmap scan report for 10.116.165.206
+Host is up (0.0015s latency).
+MAC Address: 14:5A:FC:84:91:4F (Liteon Technology)
+Nmap scan report for 10.116.165.106
+Host is up.
+Nmap done: 256 IP addresses (3 hosts up) scanned in 2.25 seconds
