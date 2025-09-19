@@ -1,0 +1,16 @@
+? (10.116.165.6) at 96:b1:aa:74:8d:23 [ether] on eth0
+default via 10.116.165.6 dev eth0 proto dhcp src 10.116.165.106 metric 100 
+10.116.165.0/24 dev eth0 proto kernel scope link src 10.116.165.106 metric 100 
+HTTP/1.1 301 Moved Permanently
+Location: http://www.google.com/
+Content-Type: text/html; charset=UTF-8
+Content-Security-Policy-Report-Only: object-src 'none';base-uri 'self';script-src 'nonce-bxql_Ha_jpdG5T_xl3E4Dw' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other-hp
+Date: Fri, 19 Sep 2025 15:32:34 GMT
+Expires: Sun, 19 Oct 2025 15:32:34 GMT
+Cache-Control: public, max-age=2592000
+Server: gws
+Content-Length: 219
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+
+Downloaded example.com saved to example.html
